@@ -1,0 +1,7 @@
+train: C:\Users\Dell\OneDrive\Documents\yolo_training_coins\yolo_data_coins\train\images #change the dir
+val: C:\Users\Dell\OneDrive\Documents\yolo_training_coins\yolo_data_coins\test\images  #change the dir
+
+nc: 4
+
+names: ["five_paisa", "twentyfive_paisa", "twenty_paisa", "one_rupee"]
+ 
